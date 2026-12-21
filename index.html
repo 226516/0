@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>陈明 · 个人网站</title>
+  <meta name="description" content="陈明的个人网站，展示简介、技能、项目作品与联系方式。" />
+  <meta name="theme-color" content="#4f46e5" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ============ 导航栏 ============ -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a class="logo" href="#top" aria-label="返回顶部">Chen<span>Ming</span></a>
+
+      <nav class="nav" id="nav" aria-label="主导航">
+        <a href="#home">首页</a>
+        <a href="#about">关于</a>
+        <a href="#skills">技能</a>
+        <a href="#projects">项目</a>
+        <a href="#contact">联系</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深浅色主题" title="切换主题">
+          <span class="theme-icon">🌙</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="展开菜单" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ 首页 / 英雄区 ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="greeting">你好，我是</p>
+          <h1>陈明<span class="wave">👋</span></h1>
+          <h2 class="hero-title">前端开发者 <span class="typing" id="typing"></span></h2>
+          <p class="hero-desc">
+            热爱设计与技术，专注于打造简洁、易用、有温度的 Web 体验。
+            这是一个完全静态的个人网站，无需服务器，可免费部署到全球任意角落。
+          </p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#projects">查看作品</a>
+            <a class="btn btn-outline" href="#contact">联系我</a>
+          </div>
+          <div class="socials">
+            <a href="#" aria-label="GitHub">GitHub</a>
+            <a href="#" aria-label="邮箱">Email</a>
+            <a href="#" aria-label="微博">Weibo</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="avatar-ring">
+            <div class="avatar">CM</div>
+          </div>
+          <div class="floating-card card-1">HTML</div>
+          <div class="floating-card card-2">CSS</div>
+          <div class="floating-card card-3">JS</div>
+        </div>
+      </div>
+      <a class="scroll-down" href="#about" aria-label="向下滚动">↓</a>
+    </section>
+
+    <!-- ============ 关于我 ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">关于我 <span>About</span></h2>
+        <div class="about-grid">
+          <div class="about-card">
+            <p>
+              我是一名充满热情的 Web 开发者，喜欢用代码把想法变成现实。
+              从页面结构到视觉设计，再到交互细节，我享受打造完整体验的过程。
+            </p>
+            <p>
+              我相信好的网站应该<strong>快速、可访问、易维护</strong>。
+              这个网站正是这一理念的实践：纯静态、零依赖后端、加载极快。
+            </p>
+          </div>
+          <div class="info-grid">
+            <div class="info-item"><span>📍</span><div><b>所在地</b><p>中国 · 上海</p></div></div>
+            <div class="info-item"><span>💼</span><div><b>身份</b><p>学生 / 前端爱好者</p></div></div>
+            <div class="info-item"><span>🎯</span><div><b>兴趣</b><p>Web 开发 · 设计 · 摄影</p></div></div>
+            <div class="info-item"><span>✉️</span><div><b>邮箱</b><p>hello@example.com</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 技能 ============ -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <h2 class="section-title">技能 <span>Skills</span></h2>
+        <div class="skills-grid" id="skillsGrid">
+          <div class="skill"><div class="skill-head"><span>HTML / CSS</span><b>90%</b></div><div class="bar"><i data-level="90"></i></div></div>
+          <div class="skill"><div class="skill-head"><span>JavaScript</span><b>80%</b></div><div class="bar"><i data-level="80"></i></div></div>
+          <div class="skill"><div class="skill-head"><span>响应式设计</span><b>85%</b></div><div class="bar"><i data-level="85"></i></div></div>
+          <div class="skill"><div class="skill-head"><span>Git / GitHub</span><b>75%</b></div><div class="bar"><i data-level="75"></i></div></div>
+          <div class="skill"><div class="skill-head"><span>UI 设计</span><b>70%</b></div><div class="bar"><i data-level="70"></i></div></div>
+          <div class="skill"><div class="skill-head"><span>SEO 基础</span><b>65%</b></div><div class="bar"><i data-level="65"></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 项目 ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section-title">项目作品 <span>Projects</span></h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-thumb t1">📝</div>
+            <div class="project-body">
+              <h3>个人博客</h3>
+              <p>基于静态站点生成的博客系统，支持标签分类与全文搜索。</p>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+              <a href="#" class="project-link">查看详情 →</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-thumb t2">🛒</div>
+            <div class="project-body">
+              <h3>待办清单应用</h3>
+              <p>支持本地存储、任务筛选和暗色模式的轻量级 To-Do 应用。</p>
+              <div class="tags"><span>JavaScript</span><span>LocalStorage</span></div>
+              <a href="#" class="project-link">查看详情 →</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-thumb t3">🌤️</div>
+            <div class="project-body">
+              <h3>天气查询小工具</h3>
+              <p>调用公开 API 查询实时天气，界面简洁，适配移动端。</p>
+              <div class="tags"><span>API</span><span>Fetch</span><span>CSS</span></div>
+              <a href="#" class="project-link">查看详情 →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 联系 ============ -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <h2 class="section-title left">联系我 <span>Contact</span></h2>
+          <p class="contact-desc">有想法或想交流？填写下面的表单，或通过邮箱直接联系我。</p>
+          <ul class="contact-list">
+            <li>✉️ &nbsp; hello@example.com</li>
+            <li>📱 &nbsp; 138-0000-0000</li>
+            <li>🌐 &nbsp; github.com/yourname</li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <input type="text" id="name" name="name" placeholder="你的名字" required />
+            <input type="email" id="email" name="email" placeholder="你的邮箱" required />
+          </div>
+          <input type="text" id="subject" name="subject" placeholder="主题" />
+          <textarea id="message" name="message" rows="5" placeholder="想说的话..." required></textarea>
+          <button class="btn btn-primary" type="submit">发送消息</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 页脚 ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> 陈明 · 用 HTML + CSS + JS 手工搭建</p>
+      <p class="footer-sub">静态网站 · 免费托管 · 无需后端</p>
+      <a href="#top" class="back-top">回到顶部 ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
